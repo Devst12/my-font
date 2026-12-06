@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Assura Fonts by Dev</title>
+  <desc id="desc">Two brush display fonts, assuradev and AssuraXuan, available in desktop and web formats.</desc>
+  <rect width="1200" height="630" fill="#0e0e11"/>
+  <text x="64" y="68" fill="#d6382f" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="2">ASSURA FONTS  /  BY DEV</text>
+  <path d="M64 94H1136M64 310H1136" stroke="#2d2d36"/>
+  <text x="64" y="205" fill="#f3f1ec" font-family="Georgia,serif" font-size="76" font-style="italic" font-weight="700">Assura Dev</text>
+  <text x="68" y="254" fill="#9a98a0" font-family="Arial,sans-serif" font-size="17">Anime ink brush · slanted · blade tails</text>
+  <text x="64" y="422" fill="#f3f1ec" font-family="Georgia,serif" font-size="76" font-style="italic" font-weight="700">Assura Xuan</text>
+  <text x="68" y="470" fill="#9a98a0" font-family="Arial,sans-serif" font-size="17">Chinese calligraphy brush · dry brush streaks</text>
+  <text x="68" y="568" fill="#f3f1ec" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1">TWO DISPLAY FONTS  /  TTF · WOFF · WOFF2</text>
+</svg>

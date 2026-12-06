@@ -1,0 +1,10 @@
+@font-face {
+  font-family: "AssuraXuan";
+  src: url("./fonts/AssuraXuan.woff2") format("woff2"),
+       url("./fonts/AssuraXuan.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-assuraxuan { font-family: "AssuraXuan", sans-serif; }

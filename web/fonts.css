@@ -1,0 +1,15 @@
+/* assuradev + AssuraXuan — by Dev (devstha.com.np) */
+@font-face {
+  font-family: 'assuradev';
+  src: url('./assuradev.woff2') format('woff2'),
+       url('./assuradev.woff') format('woff');
+  font-weight: normal; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'AssuraXuan';
+  src: url('./AssuraXuan.woff2') format('woff2'),
+       url('./AssuraXuan.woff') format('woff');
+  font-weight: normal; font-style: normal; font-display: swap;
+}
+.font-assuradev  { font-family: 'assuradev', sans-serif; }
+.font-assuraxuan { font-family: 'AssuraXuan', sans-serif; }

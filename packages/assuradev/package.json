@@ -1,0 +1,16 @@
+{
+  "name": "@devst12/assuradev",
+  "version": "1.0.0",
+  "description": "AssuraDev brush display font",
+  "license": "OFL-1.1",
+  "author": "Dev",
+  "homepage": "https://github.com/Devst12/my-font#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Devst12/my-font.git",
+    "directory": "packages/assuradev"
+  },
+  "files": ["index.css", "fonts", "OFL.txt", "README.md"],
+  "style": "index.css",
+  "sideEffects": ["*.css"]
+}
