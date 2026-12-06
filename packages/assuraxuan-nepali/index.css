@@ -1,0 +1,12 @@
+@font-face {
+  font-family: "AssuraXuan Nepali";
+  src: url("./fonts/AssuraXuanNepali.woff2") format("woff2"),
+       url("./fonts/AssuraXuanNepali.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-assura-nepali {
+  font-family: "AssuraXuan Nepali", sans-serif;
+}

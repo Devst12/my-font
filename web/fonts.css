@@ -13,3 +13,13 @@
 }
 .font-assuradev  { font-family: 'assuradev', sans-serif; }
 .font-assuraxuan { font-family: 'AssuraXuan', sans-serif; }
+
+@font-face {
+  font-family: 'AssuraXuan Nepali';
+  src: url('./AssuraXuanNepali.woff2') format('woff2'),
+       url('./AssuraXuanNepali.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+.font-assura-nepali { font-family: 'AssuraXuan Nepali', sans-serif; }
